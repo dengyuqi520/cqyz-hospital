@@ -1,0 +1,26 @@
+/* 全局设置：所有可交互元素鼠标显示手状 */
+/* 1. 按钮类元素 */
+button, 
+.btn, 
+.video-btn, 
+.report-btn, 
+.consult-btn, 
+.back-btn, 
+.close-btn, 
+.tooltip-btn,
+div{
+  cursor: pointer; /* 手状光标 */
+}
+
+/* 2. 链接及可点击文本 */
+a, 
+[role="button"], 
+.info-value .tooltip-trigger, /* 病情描述浮窗触发区 */
+.doctor-image-container, /* 医生图片区域（若需点击） */
+.video-container video /* 视频区域（若需点击交互） */ {
+  cursor: pointer;
+}
+
+/* 3. 可选：全局默认（谨慎使用，避免所有元素都显示手状） */
+/* 若需所有元素默认手状，可添加，但不推荐，会影响文本选择等体验 */
+/* body * { cursor: pointer; } */
